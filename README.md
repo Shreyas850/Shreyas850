@@ -1,80 +1,28 @@
-<h1 align="center">✨ Hey, I'm Shreyas! ✨</h1>
-<p align="center">18 y/o Developer • AI & ML Enthusiast • Mobile App Architect</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shreyas850"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=shreyas850&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=shreyas850&mode=dark&v=2026-11-11" width="100%" alt="m.s.shreyas's repositories as a metro map, one line per language" />
+</picture></a>
 
----
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 🧑‍💻 About Me
-I'm a passionate developer focused on bridging the gap between **Artificial Intelligence** and **Mobile Applications**.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=shreyas850&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=shreyas850&mode=dark&v=2026-11-11" width="100%" alt="About m.s.shreyas: ● developer . 18 · ○ ai &amp;amp; ml architect · ● building neel madhav ai · ○ rhythm &amp;amp; logic . active · [status] optimizing the future" />
+</picture>
 
-I love building intelligent apps, experimenting with LLMs (like **Gemma** & **Phi-3**) and exploring **Computer Vision**. My goal is to create systems that aren't just functional, but smart—whether that's a custom AI assistant or a next-gen Android app.
+<a href="https://github.com/Shreyas850/windows-11-3.0-main"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=0&r=windows-11-3.0-main&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=0&r=windows-11-3.0-main&mode=dark&v=2026-11-11" width="49%" alt="windows-11-3.0-main: Experience the look and feel of Windows 11 directly in your browser with this web-based clone. Enjoy a similar user interface and functionality." /></picture></a> <a href="https://github.com/Shreyas850/Neel-Madhav-AI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=1&r=Neel-Madhav-AI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=1&r=Neel-Madhav-AI&mode=dark&v=2026-11-11" width="49%" alt="Neel-Madhav-AI: Neel Madhav AI 🦚: A privacy-first voice assistant running 100% locally on your GPU. Blends spiritual wisdom (Gita/Mantras) with desktop automation using Phi-3, Llama.cpp, and ElevenLabs for hyper-realistic responses." /></picture></a>
+<a href="https://github.com/Shreyas850/Music-You"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=2&r=Music-You&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=2&r=Music-You&mode=dark&v=2026-11-11" width="49%" alt="Music-You: An Android application for streaming music from YouTube Music." /></picture></a> <a href="https://github.com/Shreyas850/LeetCode"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=3&r=LeetCode&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shreyas850&i=3&r=LeetCode&mode=dark&v=2026-11-11" width="49%" alt="LeetCode: &quot;My personal journey through LeetCode: tackling data structures and algorithms one problem at a time." /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=shreyas850&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=shreyas850&mode=dark&v=2026-11-11" width="100%" alt="Languages: Kotlin, C++, JavaScript, CSS, Python, Makefile" />
+</picture>
 
-## 🎓 Skills (Completed)
-- 🧠 **AI & ML (Python, OpenCV)**
-- 📱 **Android Development (Kotlin, Java)**
-- 🐍 **Python (Advanced)**
-- 🟦 **C & C++**
-- 🌐 **Web Technologies**
-- 🧰 **Git & GitHub**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=shreyas850&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=shreyas850&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/shreyas850">GitHub</a> · <a href="https://shreyuu-web.vercel.app/">Website</a>
 
-## 📘 Currently Learning
-- 🤖 **Generative AI & LLMs** (Fine-tuning & Implementation)
-- 👁️ **Computer Vision** (Object Detection, MediaPipe)
-- 📱 **Advanced Android** (Jetpack Compose, Custom ROMs)
-- 🐧 **Linux Environment**
-
----
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><strong>🧠 Neel Madhav AI</strong></summary>
-<br>
-An advanced AI project I am developing to explore the capabilities of modern machine learning.
-
-🔗 **GitHub:** [Shreyas850/Neel-Madhav-AI](https://github.com/Shreyas850/Neel-Madhav-AI)
-</details>
-
-<details>
-<summary><strong>🤖 Jarvis PRO V2 (Concept/In Progress)</strong></summary>
-<br>
-My personal AI assistant project designed to integrate advanced voice and vision capabilities.
-</details>
-
-<details>
-<summary><strong>🎵 Music-You</strong></summary>
-<br>
-A clean, ad-free music streaming platform inspired by Spotify.
-
-🔗 **GitHub:** [Shreyas850/Music-You](https://github.com/Shreyas850/Music-You)  
-🔗 **Live Website:** [https://music-you.lovable.app/](https://music-you.lovable.app/)
-</details>
-
----
-
-## 🧰 Tech Stack
-
-<p align="center">
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,kotlin,java,androidstudio,tensorflow,pytorch,opencv,c,cpp,git,linux,vscode" />
-</a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Shreyas850&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages" />
-</p>
----
-
-## 🤝 Connect
-If you like my work on **AI** or **Apps**, feel free to ⭐ my projects or drop ideas!
-
----
-
-<p align="center">✨ Building the future, one model at a time. ✨</p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shreyas850">GitSkins</a></sub>
