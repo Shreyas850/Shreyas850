@@ -30,8 +30,10 @@ No dependencies, no bundler. It also works opened directly from disk.
 **Vercel / Netlify:** import the repo, framework preset **Other**, no build command,
 output directory `/`. Everything is static.
 
-Once it has a URL, add it to the profile README (currently that README is the GitSkins
-metro map) — e.g. a single line under the header image:
+Once it has a URL, make the social-card path absolute in `index.html`
+(`<meta property="og:image" content="https://your-domain/assets/img/og.jpg">`) so link
+previews resolve, then add the site to the profile README (currently that README is the
+GitSkins metro map) — e.g. a single line under the header image:
 
 ```md
 [🌙 the night-shift portfolio](https://shreyas850.github.io/Shreyas850/)
