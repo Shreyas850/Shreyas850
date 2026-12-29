@@ -25,7 +25,7 @@ No dependencies, no bundler. It also works opened directly from disk.
 
 1. Repo → Settings → Pages
 2. Source: *Deploy from a branch* → Branch: `main` → folder: `/ (root)`
-3. The site appears at `https://shreyas850.github.io/Shreyas850/`
+3. The site appears at `https://shreyas850.github.io/Portfolio/`
 
 **Vercel / Netlify:** import the repo, framework preset **Other**, no build command,
 output directory `/`. Everything is static.
@@ -36,7 +36,7 @@ previews resolve, then add the site to the profile README (currently that README
 GitSkins metro map) — e.g. a single line under the header image:
 
 ```md
-[🌙 the night-shift portfolio](https://shreyas850.github.io/Shreyas850/)
+[🌙 the night-shift portfolio](https://shreyas850.github.io/Portfolio/)
 ```
 
 ## What's interactive
