@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="moonlight">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — lost in the dark · m.s.shreyas</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#05060e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060e'/%3E%3Cpath d='M42 32a14 14 0 1 1-15-18 12 12 0 0 0 15 18z' fill='%23ffb86b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .lost {
+    min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 60px 22px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(60% 60% at 50% 0%, rgba(255, 184, 107, .12), transparent 60%),
+      radial-gradient(50% 50% at 20% 90%, rgba(139, 123, 255, .1), transparent 60%);
+  }
+  .lost-stars {
+    position: absolute; inset: 0; pointer-events: none; opacity: .7;
+    background-image:
+      radial-gradient(1.4px 1.4px at 15% 20%, rgba(255,255,255,.7), transparent),
+      radial-gradient(1.2px 1.2px at 80% 15%, rgba(255,224,180,.8), transparent),
+      radial-gradient(1.6px 1.6px at 72% 70%, rgba(255,255,255,.45), transparent),
+      radial-gradient(1.2px 1.2px at 28% 78%, rgba(196,180,255,.7), transparent),
+      radial-gradient(1.3px 1.3px at 48% 35%, rgba(255,255,255,.4), transparent);
+    background-repeat: no-repeat;
+  }
+  .lost .sec-index { justify-content: center; position: relative; }
+  .lost-moon { font-size: clamp(4rem, 12vw, 7rem); color: var(--accent); line-height: 1; margin: 6px 0 18px; text-shadow: 0 0 60px var(--glow); animation: moonFloat 14s ease-in-out infinite; }
+  .lost h1 { font-size: clamp(2.2rem, 6.4vw, 4.6rem); line-height: 1; letter-spacing: -.04em; font-weight: 500; }
+  .lost h1 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--accent); }
+  .lost-sub { max-width: 48ch; margin: 22px auto 0; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+  .lost-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 28px; }
+  .lost-mono { margin-top: 34px; font-family: var(--font-mono); font-size: 9.5px; color: var(--dim); letter-spacing: .04em; }
+  @media (prefers-reduced-motion: reduce) { .lost-moon { animation: none; } }
+</style>
+</head>
+<body>
+<main class="lost">
+  <div class="lost-stars" aria-hidden="true"></div>
+  <p class="sec-index">error <span>/</span> 404</p>
+  <p class="lost-moon" aria-hidden="true">☾</p>
+  <h1>You've wandered<br><em>off the map.</em></h1>
+  <p class="lost-sub">
+    This page doesn't exist — or it's 3 a.m. and it went home. Either way, the moon is still up
+    and the good stuff is back at the portfolio.
+  </p>
+  <div class="lost-actions">
+    <a class="btn btn-primary" href="./">Back to the night shift</a>
+    <a class="btn btn-ghost" href="https://github.com/Shreyas850" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </div>
+  <p class="lost-mono">~ grep -r "that page" ./night · not found</p>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="moonlight">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m.s.shreyas — night shift portfolio</title>
+<meta name="description" content="Portfolio of m.s.shreyas (@Shreyas850) — 18-year-old AI & ML architect from India. Local-first voice assistants, 8-bit CPUs, compilers, and browser-sized operating systems. Built after midnight.">
+<meta name="author" content="m.s.shreyas">
+<meta name="theme-color" content="#05060e">
+<script>document.documentElement.classList.add("js");</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="m.s.shreyas — night shift portfolio">
+<meta property="og:description" content="AI & ML architect. I build local-first assistants, CPUs, compilers and browser-sized operating systems — mostly after midnight.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060e'/%3E%3Cpath d='M42 32a14 14 0 1 1-15-18 12 12 0 0 0 15 18z' fill='%23ffb86b'/%3E%3Ccircle cx='46' cy='20' r='2' fill='%238b7bff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript>
+  <style>
+    .boot, .cursor-glow { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .term-overlay { display: none !important; }
+  </style>
+</noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "m.s.shreyas",
+  "alternateName": "Shreyas850",
+  "jobTitle": "AI & ML Architect",
+  "url": "https://github.com/Shreyas850",
+  "sameAs": ["https://github.com/Shreyas850", "https://shreyuu-web.vercel.app/"],
+  "address": {"@type": "PostalAddress", "addressCountry": "India"},
+  "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Kotlin", "C++", "Rust", "Verilog", "Compilers"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── boot sequence ───────────────────────────────────────────── -->
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <p class="boot-brand"><span class="boot-moon">☾</span> night shift<span class="boot-cursor">_</span></p>
+    <ul class="boot-lines" id="bootLines"></ul>
+    <div class="boot-track"><span class="boot-fill"></span></div>
+    <p class="boot-hint">click anywhere to skip</p>
+  </div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-track" aria-hidden="true"><span id="scrollFill"></span></div>
+
+<!-- ── nav ─────────────────────────────────────────────────────── -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="m.s.shreyas — back to top">
+    <span class="brand-mark" aria-hidden="true">☾</span>
+    <span class="brand-text">m.s.shreyas<span class="brand-dot">.</span></span>
+  </a>
+
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#about" data-nav="about">whoami</a>
+    <a href="#activity" data-nav="activity">activity</a>
+    <a href="#stack" data-nav="stack">stack</a>
+    <a href="#work" data-nav="work">work</a>
+    <a href="#night" data-nav="night">night mode</a>
+    <a href="#contact" data-nav="contact">contact</a>
+  </nav>
+
+  <div class="nav-tools">
+    <span class="nav-clock" id="navClock" title="My local time (IST)">--:--</span>
+    <span class="nav-awake"><i class="pulse" aria-hidden="true"></i><span id="navAwake">awake</span></span>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch color theme" title="Switch color theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+    </button>
+    <button class="icon-btn term-btn" id="termBtn" type="button" aria-label="Open terminal (press tilde)" aria-haspopup="dialog" title="Open terminal (~)">
+      <span aria-hidden="true">&gt;_</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── hero ──────────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <canvas id="sky" class="sky" aria-hidden="true"></canvas>
+    <div class="hero-haze" aria-hidden="true"></div>
+
+    <div class="moon-wrap" id="moonWrap" aria-hidden="true">
+      <div class="moon-glow"></div>
+      <div class="moon">
+        <span class="crater c1"></span><span class="crater c2"></span><span class="crater c3"></span>
+        <span class="crater c4"></span><span class="crater c5"></span>
+      </div>
+      <div class="moon-orbit"><span class="satellite"></span></div>
+    </div>
+
+    <div class="skyline-host" id="skylineHost" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <p class="hero-kicker reveal">
+        <span class="kicker-dot" aria-hidden="true"></span>
+        portfolio · <span id="heroClock">--:--</span> IST · <span id="nightState">still awake</span>
+      </p>
+
+      <h1 class="hero-title">
+        <span class="title-line reveal">m<span class="title-period">.</span>s<span class="title-period">.</span></span>
+        <span class="title-line title-2 reveal">shreyas<span class="title-period">.</span></span>
+      </h1>
+
+      <p class="hero-role reveal"><span class="role-prompt" aria-hidden="true">&gt;</span> <span id="typed" aria-live="polite">AI &amp; ML architect</span><span class="caret" aria-hidden="true"></span></p>
+
+      <p class="hero-bio reveal">
+        Self-taught developer in India. I build AI that runs on your own GPU, an 8-bit CPU out of Verilog,
+        compilers for languages nobody asked for, and a browser tab that pretends to be an entire operating system.
+        The hours are bad. The commits are real.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#work">
+          <span>See the work</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn-ghost" type="button" data-open-terminal>
+          <span aria-hidden="true">&gt;_</span>
+          <span>Open terminal</span>
+          <kbd>~</kbd>
+        </button>
+      </div>
+
+      <ul class="hero-metrics reveal" aria-label="GitHub at a glance">
+        <li><strong data-count="15">15</strong><span>public repos</span></li>
+        <li><strong data-count="172">172</strong><span>contributions / yr</span></li>
+        <li><strong data-count="14">14</strong><span>languages</span></li>
+        <li><strong data-count="1.56" data-decimals="2" data-suffix="&nbsp;MB">1.56&nbsp;MB</strong><span>of public code</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-now reveal">
+      <p class="now-label">currently</p>
+      <p class="now-title">building Neel Madhav AI</p>
+      <p class="now-sub">local-first voice assistant · Phi-3 · GPU only</p>
+      <span class="now-line" aria-hidden="true"></span>
+      <p class="now-loc">Bengaluru · <span id="nowClock">--:--</span> IST</p>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+      <span>scroll</span>
+    </a>
+  </section>
+
+  <!-- ── ticker ────────────────────────────────────────────────── -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>KOTLIN</span><i>✦</i><span>C++</span><i>✦</i><span>PYTHON</span><i>✦</i><span>RUST</span><i>✦</i><span>VERILOG</span><i>✦</i><span>JAVASCRIPT</span><i>✦</i><span>SWIFT</span><i>✦</i><span>ASSEMBLY</span><i>✦</i><span>QT</span><i>✦</i><span>COMPOSE</span><i>✦</i>
+      <span>KOTLIN</span><i>✦</i><span>C++</span><i>✦</i><span>PYTHON</span><i>✦</i><span>RUST</span><i>✦</i><span>VERILOG</span><i>✦</i><span>JAVASCRIPT</span><i>✦</i><span>SWIFT</span><i>✦</i><span>ASSEMBLY</span><i>✦</i><span>QT</span><i>✦</i><span>COMPOSE</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ── about / whoami ────────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">01 <span>/</span> whoami</p>
+        <h2>I build things <em>after dark</em>.</h2>
+        <p class="sec-sub">A profile read as code: eighteen years old, self-taught, allergic to cloud dependencies, happiest between 23:00 and 04:00.</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="terminal-card reveal">
+          <div class="term-chrome">
+            <span class="chrome-dot red"></span><span class="chrome-dot amber"></span><span class="chrome-dot green"></span>
+            <span class="chrome-title">shreyas@night — whoami --verbose</span>
+          </div>
+          <div class="term-sheet" id="whoamiSheet">
+            <!-- filled by JS -->
+          </div>
+        </div>
+
+        <div class="stat-bento">
+          <article class="stat-card reveal" data-accent="amber">
+            <p class="stat-label">public repos</p>
+            <p class="stat-value"><span data-count="15">15</span></p>
+            <p class="stat-note">12 originals · 3 forks</p>
+          </article>
+          <article class="stat-card reveal" data-accent="violet">
+            <p class="stat-label">contributions</p>
+            <p class="stat-value"><span data-count="172">172</span></p>
+            <p class="stat-note">in the last 12 months</p>
+          </article>
+          <article class="stat-card reveal" data-accent="teal">
+            <p class="stat-label">longest streak</p>
+            <p class="stat-value"><span data-count="8">8</span><small>days</small></p>
+            <p class="stat-note">then a very long nap</p>
+          </article>
+          <article class="stat-card reveal" data-accent="pink">
+            <p class="stat-label">busiest day</p>
+            <p class="stat-value"><span data-count="31">31</span><small>commits</small></p>
+            <p class="stat-note">sleep is a build artifact</p>
+          </article>
+          <article class="stat-card reveal" data-accent="violet">
+            <p class="stat-label">stars earned</p>
+            <p class="stat-value"><span data-count="9">9</span></p>
+            <p class="stat-note">small numbers, real people</p>
+          </article>
+          <article class="stat-card reveal" data-accent="teal">
+            <p class="stat-label">years on github</p>
+            <p class="stat-value"><span data-count="3">3</span><small>yrs</small></p>
+            <p class="stat-note">joined July 2023 · still here</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="year-chart reveal">
+        <div class="chart-head">
+          <h3>The year, in commits</h3>
+          <p>2026 · <strong>172</strong> contributions · <span class="hl">August was feral</span></p>
+        </div>
+        <div class="bars" id="monthBars" role="img" aria-label="Monthly contributions for 2026: January 9, February 35, March 2, April 3, May 0, June 5, July 26, August 48, September 26, October 11, November 0, December 7."></div>
+        <div class="chart-foot">
+          <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── activity ──────────────────────────────────────────────── -->
+  <section class="section section-alt" id="activity">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">02 <span>/</span> activity</p>
+        <h2>A year of <em>small hours</em>.</h2>
+        <p class="sec-sub">Every square is a real day from my GitHub contribution graph. The dark ones are the interesting ones.</p>
+      </header>
+
+      <div class="activity-grid">
+        <div class="heatmap-card reveal">
+          <div class="heatmap-top">
+            <p class="heatmap-big"><span data-count="172">172</span> <span>contributions in the last year</span></p>
+            <p class="heatmap-meta"><span class="hl">47</span> active days · <span class="hl">8</span>-day streak · max <span class="hl">31</span> in a day</p>
+          </div>
+          <div class="heatmap-scroll">
+            <div class="heatmap-inner">
+              <div class="heatmap-months" id="heatMonths" aria-hidden="true"></div>
+              <div class="heatmap-body">
+                <div class="heatmap-weekdays" aria-hidden="true">
+                  <span class="wd-label r2">Mon</span>
+                  <span class="wd-label r4">Wed</span>
+                  <span class="wd-label r6">Fri</span>
+                </div>
+                <div class="heatmap" id="heatmap" role="img" aria-label="Contribution heatmap for the last year: 172 contributions across 47 active days, with a maximum of 31 in one day."></div>
+              </div>
+            </div>
+          </div>
+          <div class="heatmap-legend">
+            <span>quiet</span>
+            <i class="cell l0"></i><i class="cell l1"></i><i class="cell l2"></i><i class="cell l3"></i><i class="cell l4"></i>
+            <span>loud</span>
+            <span class="legend-spacer"></span>
+            <span class="legend-note">hover a square · <span id="heatHover">—</span></span>
+          </div>
+          <p class="heatmap-note">One person, one laptop, and an unreasonable amount of chai. Friday and Saturday nights are doing most of the heavy lifting.</p>
+        </div>
+
+        <aside class="weekday-card reveal">
+          <h3>When the week gets loud</h3>
+          <p class="weekday-sub">Contributions by weekday, last 12 months.</p>
+          <div class="weekday-bars" id="weekdayBars"></div>
+          <p class="weekday-note">Saturday: <strong>44</strong> contributions. Sunday is for decompiling, apparently.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── stack ─────────────────────────────────────────────────── -->
+  <section class="section" id="stack">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">03 <span>/</span> stack</p>
+        <h2>Kotlin by volume. <em>C++ by conviction.</em></h2>
+        <p class="sec-sub">Bytes across all public repositories, forks excluded. Tap a language to filter the work below.</p>
+      </header>
+
+      <div class="stack-grid">
+        <div class="donut-card reveal">
+          <div class="donut-wrap">
+            <svg class="donut" id="donut" viewBox="0 0 240 240" role="img" aria-label="Language distribution by bytes across public repositories">
+              <circle class="donut-track" cx="120" cy="120" r="88"></circle>
+              <!-- arcs injected by JS -->
+            </svg>
+            <div class="donut-center">
+              <p class="donut-label">public code</p>
+              <p class="donut-total">1.56<span>MB</span></p>
+              <p class="donut-sub">14 languages</p>
+            </div>
+          </div>
+          <div class="donut-foot">
+            <p><strong id="donutHoverName">Kotlin</strong> <span id="donutHoverValue">57.4% · 893.9 KB</span></p>
+            <p class="donut-hint">hover / tap an arc</p>
+          </div>
+        </div>
+
+        <div class="lang-list reveal" id="langList" role="group" aria-label="Languages by byte count"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── work ──────────────────────────────────────────────────── -->
+  <section class="section section-alt" id="work">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">04 <span>/</span> work</p>
+        <h2>Twelve repos, <em>one long night</em>.</h2>
+        <p class="sec-sub">AI on your own GPU, an 8-bit CPU, a compiler and its IDE, a browser-sized operating system, games. Filter by whatever you're curious about.</p>
+      </header>
+
+      <div class="work-toolbar reveal">
+        <div class="chips" id="chips" role="group" aria-label="Filter projects">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span>12</span></button>
+          <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI / ML <span>3</span></button>
+          <button class="chip" type="button" data-filter="systems" aria-pressed="false">Systems <span>4</span></button>
+          <button class="chip" type="button" data-filter="app" aria-pressed="false">Apps <span>1</span></button>
+          <button class="chip" type="button" data-filter="web" aria-pressed="false">Web <span>2</span></button>
+          <button class="chip" type="button" data-filter="game" aria-pressed="false">Games <span>2</span></button>
+          <button class="chip" type="button" data-filter="algorithms" aria-pressed="false">DSA <span>1</span></button>
+        </div>
+        <p class="lang-filter" id="langFilter" hidden>
+          filtered by <strong id="langFilterName"></strong>
+          <button type="button" id="langFilterClear" aria-label="Clear language filter">×</button>
+        </p>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+      <p class="work-empty" id="workEmpty" hidden>Nothing here yet. Try clearing the filter — or open the terminal and <code>open evaai</code>.</p>
+
+      <div class="influences reveal">
+        <p class="inf-title">things I read / star / learn from</p>
+        <ul class="inf-list">
+          <!-- injected -->
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── night mode ────────────────────────────────────────────── -->
+  <section class="section" id="night">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">05 <span>/</span> rhythm &amp; logic</p>
+        <h2>The soundtrack of the <em>night shift</em>.</h2>
+        <p class="sec-sub">My bio says “rhythm &amp; logic”, so here is both: a tiny generative sequencer running on the Web Audio API. No samples, no files — every sound is maths.</p>
+      </header>
+
+      <div class="night-grid">
+        <div class="night-copy reveal">
+          <div class="night-clock" id="nightClock">
+            <div class="night-clock-top">
+              <span class="night-moon" id="nightMoon" aria-hidden="true">☾</span>
+              <div>
+                <p class="night-clock-label">local time · IST</p>
+                <p class="night-clock-time" id="bigClock">--:--:--</p>
+              </div>
+              <span class="night-badge" id="nightBadge">deep night</span>
+            </div>
+            <div class="night-track"><span id="nightFill"></span></div>
+            <div class="night-meta">
+              <span id="nightMetaLeft">night 63% elapsed</span>
+              <span id="nightMetaRight">sunrise in 4h 12m</span>
+            </div>
+          </div>
+
+          <p class="night-note">
+            This site, the CPU simulator, the compiler, and most of Neel Madhav were written while the rest of
+            the timezone slept. The sequencer below is the same idea in miniature: four voices, eight steps,
+            and a clock that never asks permission.
+          </p>
+
+          <ul class="night-facts">
+            <li><span>23:40</span> the good ideas arrive</li>
+            <li><span>01:15</span> the compiler finally links</li>
+            <li><span>03:02</span> renaming everything, again</li>
+            <li><span>05:49</span> “just one more commit”</li>
+          </ul>
+        </div>
+
+        <div class="sequencer reveal" id="sequencer">
+          <div class="seq-head">
+            <div class="seq-title-group">
+              <p class="seq-eyebrow">night-shift sequencer</p>
+              <p class="seq-title">four voices, eight steps</p>
+            </div>
+            <div class="seq-controls">
+              <button class="seq-play" id="seqPlay" type="button" aria-pressed="false">
+                <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path class="play-icon" d="M6 4l10 6-10 6z" fill="currentColor"/><g class="stop-icon"><rect x="5" y="5" width="10" height="10" rx="1.5" fill="currentColor"/></g></svg>
+                <span id="seqPlayLabel">play</span>
+              </button>
+              <button class="seq-mini" id="seqRand" type="button" title="Randomize pattern">rand</button>
+              <button class="seq-mini" id="seqClear" type="button" title="Clear pattern">clear</button>
+            </div>
+          </div>
+
+          <div class="seq-body">
+            <div class="seq-track-labels" aria-hidden="true">
+              <span>kick</span><span>hat</span><span>bass</span><span>lead</span>
+            </div>
+            <div class="seq-grid" id="seqGrid" role="group" aria-label="Step sequencer, four tracks by eight steps"></div>
+          </div>
+
+          <div class="seq-footer">
+            <div class="seq-bpm">
+              <label for="seqBpm">bpm</label>
+              <input id="seqBpm" type="range" min="70" max="140" step="1" value="96">
+              <output id="seqBpmOut" for="seqBpm">96</output>
+            </div>
+            <label class="seq-preset">preset
+              <select id="seqPreset">
+                <option value="nights">night shift</option>
+                <option value="lofi">lo-fi</option>
+                <option value="focus">focus</option>
+                <option value="empty">empty</option>
+              </select>
+            </label>
+            <p class="seq-hint" id="seqHint">press play — sound starts on your click</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── timeline ──────────────────────────────────────────────── -->
+  <section class="section section-alt" id="path">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-index">06 <span>/</span> the path</p>
+        <h2>Since 2023, <em>in the dark</em>.</h2>
+        <p class="sec-sub">Not a résumé — just the order things happened in. Three and a half years of repos, each one a night I didn't sleep.</p>
+      </header>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <!-- ── contact ───────────────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="contact-art" aria-hidden="true"></div>
+    <div class="contact-stars" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="sec-index reveal">07 <span>/</span> contact</p>
+      <h2 class="contact-title reveal">Let's build something<br><em>that shouldn't exist.</em></h2>
+      <p class="contact-sub reveal">Open to hard problems, internships, collaborations, and people who reply at 2 a.m. Fastest way to reach me is email — I check it between compiles.</p>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary" href="mailto:shreyasms49@gmail.com">
+          <span>shreyasms49@gmail.com</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn-ghost" type="button" id="copyEmail" data-email="shreyasms49@gmail.com">
+          <span>copy address</span>
+        </button>
+      </div>
+      <ul class="contact-links reveal">
+        <li><a href="https://github.com/Shreyas850" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://shreyuu-web.vercel.app/" target="_blank" rel="noopener noreferrer">old site <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/Shreyas850?tab=repositories" target="_blank" rel="noopener noreferrer">all repos <span aria-hidden="true">↗</span></a></li>
+        <li><a href="mailto:shreyasms49@gmail.com">email <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand"><span aria-hidden="true">☾</span> m.s.shreyas<span>.</span></p>
+    <p class="footer-note">Designed and coded between 1 and 4 a.m. · vanilla HTML/CSS/JS · no trackers, no frameworks, no adult supervision.</p>
+    <div class="footer-right">
+      <p class="footer-clock">your time <span id="footerClock">--:--</span> · mine <span id="footerIst">--:--</span></p>
+      <a class="to-top" href="#top">back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+  <p class="footer-hint">psst — type <button type="button" class="inline-term" data-open-terminal>help</button> in the terminal, or press <kbd>~</kbd>. there are a few secrets.</p>
+</footer>
+
+<!-- ── terminal ───────────────────────────────────────────────── -->
+<div class="term-overlay" id="terminal" hidden>
+  <div class="term-window" role="dialog" aria-modal="true" aria-labelledby="termTitle">
+    <div class="term-chrome">
+      <span class="chrome-dot red"></span><span class="chrome-dot amber"></span><span class="chrome-dot green"></span>
+      <span class="chrome-title" id="termTitle">shreyas@night: ~</span>
+      <button class="term-close" id="termClose" type="button" aria-label="Close terminal">esc / ×</button>
+    </div>
+    <div class="term-body" id="termBody" role="log" aria-live="polite"></div>
+    <form class="term-form" id="termForm" autocomplete="off">
+      <span class="term-prompt" aria-hidden="true">~/night $</span>
+      <label class="sr-only" for="termInput">Terminal command</label>
+      <input class="term-input" id="termInput" type="text" spellcheck="false" autocapitalize="off" placeholder="help">
+      <button type="submit" class="sr-only">Run command</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
